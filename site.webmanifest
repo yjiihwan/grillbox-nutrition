@@ -1,0 +1,15 @@
+{
+  "name": "그릴박스 · 메뉴별 영양성분",
+  "short_name": "그릴박스 영양성분",
+  "description": "그릴박스 덮밥·파스타·카레 메뉴별 칼로리·단백질·탄수화물·지방 안내",
+  "start_url": "./",
+  "display": "browser",
+  "background_color": "#131211",
+  "theme_color": "#131211",
+  "lang": "ko",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
